@@ -6,5 +6,6 @@
 
 [4. Computing polygenic risk scores without validation arguments](https://github.com/georginafp/TFM_PRSs/wiki/4.-Computing-PRSs-without-validation-arguments)
 
-## 4. Scaling and plotting the polygenic risk scores
-## 5. Determining and plotting the best threshold 
+[5. Scaling and plotting PRSs](https://github.com/georginafp/TFM_PRSs/wiki/5.-Scaling-and-plotting-PRSs)
+
+Determining and plotting the best threshold 
