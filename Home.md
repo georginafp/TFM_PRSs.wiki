@@ -8,4 +8,6 @@
 
 [5. Scaling and plotting PRSs](https://github.com/georginafp/TFM_PRSs/wiki/5.-Scaling-and-plotting-PRSs)
 
-Determining and plotting the best threshold 
+[6. Summarising results and creating matrices](https://github.com/georginafp/TFM_PRSs/wiki/6.-Summarising-results-and-creating-matrices)
+
+[7. Descriptive analyses](https://github.com/georginafp/TFM_PRSs/wiki/7.-Descriptive-analyses)
