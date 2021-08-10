@@ -2,9 +2,9 @@
 
 [2. Preparing phenotypic data](https://github.com/georginafp/TFM_PRSs/wiki/2.-Preparing-phenotypic-data)
 
-[3. Computing polygenic risk scores with validation arguments](https://github.com/georginafp/TFM_PRSs/wiki/3.-Computing-PRS-with-validation-arguments)
+[3. Computing PRS with validation arguments (chr:pos nomenclature)](https://github.com/georginafp/TFM_PRSs/wiki/3.-Computing-PRS-with-validation-arguments-(chr:pos-nomenclature))
 
-[4. Computing polygenic risk scores without validation arguments](https://github.com/georginafp/TFM_PRSs/wiki/4.-Computing-PRSs-without-validation-arguments)
+[4. Computing PRSs without validation arguments (rs nomenclature)](https://github.com/georginafp/TFM_PRSs/wiki/4.-Computing-PRSs-without-validation-arguments-(rs-nomenclature))
 
 [5. Scaling and plotting PRSs](https://github.com/georginafp/TFM_PRSs/wiki/5.-Scaling-and-plotting-PRSs)
 
