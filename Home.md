@@ -12,4 +12,4 @@
 
 [7. Descriptive analyses](https://github.com/georginafp/TFM_PRSs/wiki/7.-Descriptive-analyses)
 
-[8. Statistical analyses](https://github.com/georginafp/TFM_PRSs/wiki/7.-Descriptive-analyses)
+[8. Statistical analyses](https://github.com/georginafp/TFM_PRSs/wiki/(.-Statistical-analyses)
