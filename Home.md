@@ -16,3 +16,4 @@
 
 [9. Intetraction plots](https://github.com/georginafp/TFM_PRSs/wiki/9.-Interaction-plots)
 
+[10. PRS descriptions](https://github.com/georginafp/TFM_PRSs/wiki/10.-PRS-descriptions)
